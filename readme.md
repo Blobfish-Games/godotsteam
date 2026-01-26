@@ -18,7 +18,7 @@ Documentation
 ---
 [Documentation is available here](https://godotsteam.com).  You can also check out the Search Help section inside Godot Engine.  [To start, try checking out our tutorial on initializing Steam.](https://godotsteam.com/tutorials/initializing/)  There are additional tutorials, with more in the works.  You can also [check out additional Godot and Steam related videos, text, additional tools, plug-ins, etc. here.](https://godotsteam.com/resources/external/)
 
-Feel free to chat with us about GodotSteam or ask for assistance on the [Discord server](https://discord.gg/SJRSq6K).
+Feel free to chat with us about GodotSteam or ask for assistance on the [Matrix server](https://matrix.to/#/#godotsteam:converser.eu) or [IRC on Libera Chat](irc://irc.libera.chat/#godotsteam).
 
 
 Donate
@@ -67,6 +67,7 @@ GodotSteam Version | Broken Compatibility
 3.27 | setLeaderboardDetailsMax removed
 3.29 | getItemDefinitionProperty return a dictionary, html_needs_paint key 'bgra' changed to 'rbga', removed first argument for stat request in steamInit and steamInitEx, steamInit returns intended bool value
 3.30 | Variety of small break points, refer to [3.30 changelog for details](https://godotsteam.com/changelog/godot3/)
+3.31 | Windows projects using Steam SDK 1.63 are meant to work with Proton 11 or Experimental on Linux / Steam Deck.
 
 
 Quick How-To
